@@ -1,0 +1,11 @@
+### Methods:
+
+* Cookie.set(name, value, options)
+options:
+"expites" - ttl of cookie (int or Date)
+"path" - cookie path
+"domain" - cookie domain
+"secure" - (Boolean) if true, use protected connection only
+
+* Cookie.get(name);
+* Cookie.delete(name);
