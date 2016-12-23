@@ -1,1 +1,1 @@
-Welcome to the Cookie.js wiki!
+[Methods](https://github.com/RibSelezen/Cookie.js/wiki/Methods)
